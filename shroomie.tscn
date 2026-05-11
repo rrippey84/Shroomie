@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://6a1b7uwqqke4"]
+
+[ext_resource type="Texture2D" uid="uid://b6ivb74gla1ah" path="res://Assets/cute mushroom walk.png" id="1_4nvqu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fq8ut"]
+atlas = ExtResource("1_4nvqu")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1k6v2"]
+atlas = ExtResource("1_4nvqu")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3wjei"]
+atlas = ExtResource("1_4nvqu")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shvkm"]
+atlas = ExtResource("1_4nvqu")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m7aoq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fq8ut")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1k6v2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3wjei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_shvkm")
+}],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1902214566]
+position = Vector2(2, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=644298459]
+sprite_frames = SubResource("SpriteFrames_m7aoq")
+animation = &"new_animation"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1308987712]

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bju8tnue8axkx"]
+
+[ext_resource type="Texture2D" uid="uid://bdufvtjlnjkt6" path="res://Scenes/Levels/title_shroomie.png" id="1_18xcg"]
+[ext_resource type="Script" uid="uid://svr7tmnedn6w" path="res://title_shroomie.gd" id="2_503u3"]
+[ext_resource type="Texture2D" uid="uid://3a8qfuo6tiym" path="res://Assets/start_normal.png" id="2_busx5"]
+[ext_resource type="Texture2D" uid="uid://diuv13gh2csr7" path="res://Assets/play_normal.png" id="3_503u3"]
+[ext_resource type="Texture2D" uid="uid://ctil7mjtdwoy6" path="res://Assets/quit_normal.png" id="4_ffxjf"]
+
+[node name="TitleShroomie" type="Sprite2D" unique_id=658025339]
+position = Vector2(578.00006, 325.00003)
+scale = Vector2(2.0056407, 2.0056407)
+texture = ExtResource("1_18xcg")
+script = ExtResource("2_503u3")
+
+[node name="NewGame" type="Button" parent="." unique_id=471226836]
+offset_left = -46.867847
+offset_top = 107.197655
+offset_right = 345.13214
+offset_bottom = 259.19766
+scale = Vector2(0.20742686, 0.20742686)
+icon = ExtResource("2_busx5")
+
+[node name="LoadGame" type="Button" parent="." unique_id=882092520]
+offset_left = 143.0964
+offset_top = 107.197655
+offset_right = 535.09644
+offset_bottom = 259.19766
+scale = Vector2(0.20139469, 0.20139469)
+icon = ExtResource("3_503u3")
+
+[node name="Quit" type="Button" parent="." unique_id=1570775568]
+offset_left = -237.33067
+offset_top = 107.19764
+offset_right = 154.66933
+offset_bottom = 259.19763
+scale = Vector2(0.20569128, 0.20569128)
+icon = ExtResource("4_ffxjf")

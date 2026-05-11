@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://tilfspdjesne"]
+
+[ext_resource type="Script" uid="uid://d2gb22k5k8keb" path="res://Pause_menu.gd" id="1_d3xb4"]
+[ext_resource type="Texture2D" uid="uid://cyna3wipojyvj" path="res://Assets/BG_2.png" id="2_e8sti"]
+[ext_resource type="Texture2D" uid="uid://ccw1y130no52w" path="res://Assets/fancyButtonReady.png" id="2_mxa3g"]
+[ext_resource type="Texture2D" uid="uid://cg57p3xtde7t" path="res://Assets/fancyButtonPressed.png" id="3_e8sti"]
+[ext_resource type="Texture2D" uid="uid://daqbi8gj6268f" path="res://Assets/fancyButtonHovered.png" id="4_q2yj1"]
+[ext_resource type="Texture2D" uid="uid://mrh0uwabxlpy" path="res://Assets/fancyButtonDisabled.png" id="5_a32ks"]
+[ext_resource type="FontFile" uid="uid://38gbcdipaf72" path="res://Assets/NotJamBlkltr16.ttf" id="6_g7dbl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lv42l"]
+font = ExtResource("6_g7dbl")
+font_size = 8
+font_color = Color(1, 0, 1, 1)
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ub45p"]
+font = ExtResource("6_g7dbl")
+font_size = 12
+font_color = Color(1, 0.00392157, 1, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_42xcf"]
+font = ExtResource("6_g7dbl")
+font_size = 12
+font_color = Color(1, 0, 1, 1)
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Pause_menu" type="Control" unique_id=1226973382]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d3xb4")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1519835871]
+layout_mode = 0
+offset_left = -318.0
+offset_top = -3.0
+offset_right = 1828.0
+offset_bottom = 646.0
+texture = ExtResource("2_e8sti")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=571593498]
+layout_mode = 0
+offset_left = 812.0
+offset_top = 272.0
+offset_right = 1324.0
+offset_bottom = 528.0
+scale = Vector2(0.433929, 0.405407)
+texture_normal = ExtResource("2_mxa3g")
+texture_pressed = ExtResource("3_e8sti")
+texture_hover = ExtResource("4_q2yj1")
+texture_disabled = ExtResource("5_a32ks")
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=1510168423]
+layout_mode = 0
+offset_left = 78.3539
+offset_top = 39.4665
+offset_right = 118.354
+offset_bottom = 62.4665
+scale = Vector2(8.97136, 7.96408)
+text = "RESUME"
+label_settings = SubResource("LabelSettings_lv42l")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=642604740]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 270.0
+offset_right = 660.0
+offset_bottom = 526.0
+scale = Vector2(0.491087, 0.439201)
+texture_normal = ExtResource("2_mxa3g")
+texture_pressed = ExtResource("3_e8sti")
+texture_hover = ExtResource("4_q2yj1")
+texture_disabled = ExtResource("5_a32ks")
+
+[node name="Label" type="Label" parent="TextureButton2" unique_id=428457812]
+layout_mode = 0
+offset_left = 79.4156
+offset_top = 100.182
+offset_right = 119.416
+offset_bottom = 123.182
+scale = Vector2(8.82193, 4.9068)
+text = "QUIT"
+label_settings = SubResource("LabelSettings_ub45p")
+
+[node name="Label" type="Label" parent="." unique_id=1870368678]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 140.0
+offset_right = 549.0
+offset_bottom = 163.0
+scale = Vector2(4.64607, 2.54092)
+text = "PAUSE"
+label_settings = SubResource("LabelSettings_42xcf")
+
+[connection signal="gui_input" from="." to="." method="_input"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="TextureButton2" to="." method="_on_quit_button_pressed"]
